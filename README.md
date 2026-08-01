@@ -1,16 +1,44 @@
-# React + Vite
+# 🛒 SHOPPING CART UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and fully responsive shopping cart interface built with React, designed for an e-commerce storefront experience. This UI demonstrates product listing, cart management, and a smooth checkout flow.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Product Listing** – Display products with images, titles, prices, and ratings
+- **Add to Cart** – Add/remove items with quantity controls
+- **Cart Management** – View cart items, update quantities, or remove products
+- **Price Calculation** – Automatically calculates subtotal, tax, and total price
+- **Responsive Design** – Optimized for mobile, tablet, and desktop screens
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 18** (with Hooks: `useState`, `useEffect`, `useContext`)
+- **Vite** – as build tool for fast development
+- **Tailwind CSS** – for utility-first styling
+- **JSON Server** – for mock REST API and fake backend
+- **React Icons** – for clean iconography
+- **LocalStorage** – to persist cart data
+
+---
+
+## 🚀 Installation & Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/your-username/shopping-cart-ui.git
+
+# Navigate to project folder
+cd shopping-cart-ui
+
+# Install dependencies
+npm install
+
+# Run the JSON Server (mock backend)
+npm run json-server
+
+# In a new terminal, run the development server
+npm run dev
